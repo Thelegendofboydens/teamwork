@@ -1,0 +1,45 @@
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build directories
+bin/
+obj/
+**/bin/
+**/obj/
+
+## Visual Studio Code
+.vscode/
+
+## Rider
+.idea/
+
+## NuGet
+*.nupkg
+.nuget/
+packages/
+
+## Test results
+TestResults/
+
+## Logs
+*.log
+
+## OS files
+Thumbs.db
+.DS_Store
+
+## ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+## Keep important source and repo files
+!.gitignore
+!Test/Program.cs
+!*.sln
+!**/*.csproj
+
